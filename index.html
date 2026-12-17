@@ -203,6 +203,12 @@
             <option value="Kewirausahaan">Kewirausahaan</option>
             <option value="Bangunlah Jiwa dan Raganya">Bangunlah Jiwa dan Raganya</option>
             <option value="Rekayasa dan Teknologi">Rekayasa dan Teknologi</option>
+            <option value="Literasi & Numerasi Kontekstual">Literasi & Numerasi Kontekstual</option>
+            <option value="Cinta Tanah Air & Bela Negara">Cinta Tanah Air & Bela Negara</option>
+            <option value="Keamanan, Keselamatan & Tanggap Bencana">Keamanan, Keselamatan & Tanggap Bencana</option>
+            <option value="Warga Digital Cerdas & Aman">Warga Digital Cerdas & Aman</option>
+            <option value="Ekologi & Ketahanan Pangan / Kebun Sekolah">Ekologi & Ketahanan Pangan / Kebun Sekolah</option>
+            <option value="Seni, Budaya & Ekspresi Kreatif">Seni, Budaya & Ekspresi Kreatif</option>
             <option value="RANDOM">Acak Semua Tema</option>
           </select>
         </div>
@@ -358,7 +364,7 @@
       }
     };
 
-    // Database Kaya: 6 Tema x 3 Fase x 2 Variasi Judul per Tema & Fase (Total 36 Skenario Lengkap)
+    // Database Kaya: 12 Tema x 3 Fase x 2 Variasi Judul per Tema & Fase (Total 72 Skenario Lengkap)
     const DATABASE = {
       'Gaya Hidup Berkelanjutan': {
         A: [
@@ -916,6 +922,564 @@
               kontekstualisasi: 'Mempelajari langkah cek fakta: cek sumber, baca tuntas, tanyakan guru/orang tua.',
               aksi: 'Membuat infografis cetak/digital atau komik pendek bertema "Saring Sebelum Sharing".',
               refleksi: 'Mempresentasikan karya kampanye dan mengevaluasi pemahaman teman mengenai bahaya hoaks.'
+            }
+          }
+        ]
+      },
+
+      'Literasi & Numerasi Kontekstual': {
+        A: [
+          {
+            judul: 'Pojok Baca Ceria & Pohon Kata Kelas',
+            tujuan: 'Peserta didik mampu mengenal kosakata baru dari buku cerita bergambar, memilih buku bacaan yang disukai, serta mempraktikkan kebiasaan membaca nyaring dan menempel daun kata baru di pohon literasi kelas.',
+            dimensi: [
+              { nama: 'Mandiri', elemen: 'Regulasi diri: Menumbuhkan minat baca mandiri secara bertahap.' },
+              { nama: 'Kreatif', elemen: 'Menghias daun kata dan kartu buku favorit dengan menarik.' }
+            ],
+            alur: {
+              pengenalan: 'Membaca nyaring satu dongeng pendek bersama guru dan menebak isi cerita dari gambar sampul.',
+              kontekstualisasi: 'Memilih satu kata baru yang paling menarik dari cerita dan menyebutkan artinya secara sederhana.',
+              aksi: 'Menulis kata baru tersebut pada potongan kertas berbentuk daun dan menempelkannya di pohon baca kelas.',
+              refleksi: 'Menceritakan satu kalimat tentang tokoh kesukaan dalam buku yang baru dibaca.'
+            }
+          },
+          {
+            judul: 'Berhitung Seru dengan Benda di Sekitarku',
+            tujuan: 'Peserta didik mampu mengenal konsep bilangan dan pola sederhana melalui benda nyata di kelas, memilih alat hitung konkret (kancing/stik/tutup botol), serta mempraktikkan penjumlahan sederhana sambil bermain.',
+            dimensi: [
+              { nama: 'Bernalar kritis', elemen: 'Mengelompokkan dan menghitung benda konkret secara teliti.' },
+              { nama: 'Bergotong royong', elemen: 'Kolaborasi: Bekerja sama dalam permainan kartu angka.' }
+            ],
+            alur: {
+              pengenalan: 'Permainan tepuk angka dan lagu berhitung ceria bersama seluruh kelas.',
+              kontekstualisasi: 'Mengumpulkan benda kecil aman di sekitar (stik es krim atau tutup botol) untuk dikelompokkan sesuai jumlah.',
+              aksi: 'Membuat kartu domino angka sederhana dari kertas karton dan memainkannya bersama teman sebangku.',
+              refleksi: 'Menyebutkan benda mana yang paling banyak dan paling sedikit ditemukan hari ini.'
+            }
+          }
+        ],
+        B: [
+          {
+            judul: 'Jurnal Membaca & Resensi Buku Mini',
+            tujuan: 'Peserta didik mampu menjelaskan unsur utama cerita (tokoh, latar, pesan moral) dari buku bacaan, membuat kartu resensi buku bergambar secara kreatif, serta menceritakan kembali isi buku kepada teman kelompok.',
+            dimensi: [
+              { nama: 'Bernalar kritis', elemen: 'Memahami dan merangkum informasi penting dari teks bacaan.' },
+              { nama: 'Mandiri', elemen: 'Disiplin mengisi jurnal membaca harian selama kegiatan berlangsung.' }
+            ],
+            alur: {
+              pengenalan: 'Kunjungan ke perpustakaan atau pojok baca sekolah untuk memilih satu buku cerita pilihan.',
+              kontekstualisasi: 'Membaca buku dan mencatat tokoh utama, tempat kejadian, serta pesan baik dalam lembar panduan.',
+              aksi: 'Membuat kartu resensi buku mini atau pembatas buku berisi ringkasan cerita dan rekomendasi.',
+              refleksi: 'Saling bertukar buku dengan teman setelah menceritakan bagian paling seru dari cerita.'
+            }
+          },
+          {
+            judul: 'Matematika di Kantin & Taman Sekolah',
+            tujuan: 'Peserta didik mampu menjelaskan cara membaca harga serta mengukur panjang/berat benda sederhana, bekerja sama mencatat data pengukuran atau belanja simulasi, serta menceritakan temuan angkanya di depan kelas.',
+            dimensi: [
+              { nama: 'Bernalar kritis', elemen: 'Mengolah data pengukuran dan perhitungan sehari-hari secara akurat.' },
+              { nama: 'Bergotong royong', elemen: 'Kolaborasi: Berbagi tugas mencatat dan mengukur dalam kelompok.' }
+            ],
+            alur: {
+              pengenalan: 'Diskusi kelas mengenai kegunaan angka dalam kehidupan sehari-hari (uang saku, jam, panjang meja).',
+              kontekstualisasi: 'Praktik mengukur panjang benda di kelas/taman atau mendata daftar harga jajanan kantin.',
+              aksi: 'Menyusun poster tabel data sederhana lengkap dengan perbandingan benda terpanjang atau harga termurah.',
+              refleksi: 'Menjelaskan manfaat belajar berhitung dan mengukur saat membantu orang tua di rumah.'
+            }
+          }
+        ],
+        C: [
+          {
+            judul: 'Majalah Dinding & Antologi Cerita Sekolah',
+            tujuan: 'Peserta didik mampu menganalisis struktur teks berita/cerpen sederhana, merancang edisi majalah dinding (mading) atau buku antologi karya kelas, serta mengevaluasi keterbacaan tulisan bersama tim redaksi.',
+            dimensi: [
+              { nama: 'Kreatif', elemen: 'Menghasilkan karya tulis dan tata letak mading yang komunikatif.' },
+              { nama: 'Bergotong royong', elemen: 'Kolaborasi: Membagi peran penulis, ilustrator, dan editor tim.' }
+            ],
+            alur: {
+              pengenalan: 'Mengamati contoh mading sekolah/majalah anak dan mendiskusikan rubrik yang menarik minat pembaca.',
+              kontekstualisasi: 'Wawancara singkat dengan guru/siswa lain dan menyusun draf cerita pendek atau artikel sekolah.',
+              aksi: 'Menyunting tulisan, membuat ilustrasi, dan memajang edisi perdana Mading Kelas di papan informasi.',
+              refleksi: 'Mengevaluasi respons pembaca kelas lain dan menyusun rencana perbaikan untuk edisi berikutnya.'
+            }
+          },
+          {
+            judul: 'Detektif Data: Survei & Grafik Kehidupan Sekolah',
+            tujuan: 'Peserta didik mampu menganalisis pertanyaan survei sederhana di lingkungan sekolah, merancang instrumen pengumpulan data, menyajikan hasil dalam diagram batang/lingkaran, serta mempresentasikan rekomendasi solusinya.',
+            dimensi: [
+              { nama: 'Bernalar kritis', elemen: 'Mengumpulkan, memvalidasi, dan menafsirkan data numerasi secara logis.' },
+              { nama: 'Mandiri', elemen: 'Bertanggung jawab menyelesaikan pengolahan data kelompok tepat waktu.' }
+            ],
+            alur: {
+              pengenalan: 'Menentukan topik survei menarik (misalnya hobi membaca, jenis bekal favorit, atau cara berangkat sekolah).',
+              kontekstualisasi: 'Menyusun lembar kuesioner singkat dan melakukan wawancara kepada minimal 20 responden siswa.',
+              aksi: 'Mengolah data menjadi tabel frekuensi dan menggambar diagram batang berwarna pada kertas karton.',
+              refleksi: 'Mempresentasikan temuan data dan menarik kesimpulan bermanfaat bagi kegiatan sekolah.'
+            }
+          }
+        ]
+      },
+
+      'Cinta Tanah Air & Bela Negara': {
+        A: [
+          {
+            judul: 'Mengenal Bendera Merah Putih & Lagu Kebangsaan',
+            tujuan: 'Peserta didik mampu mengenal warna bendera negara serta simbol Garuda Pancasila, memilih sikap tertib saat upacara bendera, serta mempraktikkan menyanyikan lagu Indonesia Raya dengan khidmat dan rapi.',
+            dimensi: [
+              { nama: 'Berkebinekaan global', elemen: 'Mengenal identitas dan simbol kebangsaan Indonesia.' },
+              { nama: 'Beriman, bertakwa kepada Tuhan YME, dan berakhlak mulia', elemen: 'Akhlak bernegara: Menunjukkan sikap hormat saat upacara.' }
+            ],
+            alur: {
+              pengenalan: 'Menyimak gambar bendera Merah Putih dan lambang Garuda Pancasila sambil mendengarkan arti warna secara sederhana.',
+              kontekstualisasi: 'Latihan posisi sikap sempurna, hormat bendera, dan antre tertib di barisan kelas.',
+              aksi: 'Membuat kerajinan bendera kertas mini dan menyanyikan lagu nasional "Indonesia Raya" serta "Garuda Pancasila".',
+              refleksi: 'Menceritakan perasaan bangga saat ikut upacara bendera hari Senin.'
+            }
+          },
+          {
+            judul: 'Disiplin Cilik di Rumah & Sekolah',
+            tujuan: 'Peserta didik mampu mengenal aturan sederhana di kelas, menyebutkan manfaat datang tepat waktu, serta mempraktikkan sikap tertib antre dan merapikan perlengkapan sekolah sendiri.',
+            dimensi: [
+              { nama: 'Mandiri', elemen: 'Regulasi diri: Membiasakan disiplin waktu dan kerapian diri.' },
+              { nama: 'Bergotong royong', elemen: 'Membantu menjaga ketertiban bersama di dalam kelas.' }
+            ],
+            alur: {
+              pengenalan: 'Bercerita tentang anak yang datang tepat waktu dan siap belajar di pagi hari.',
+              kontekstualisasi: 'Mengamati gambar aturan kelas (antre masuk, duduk rapi, merapikan sepatu/tas).',
+              aksi: 'Membuat stiker "Bintang Disiplin" untuk ditempel pada papan prestasi setiap berhasil mematuhi aturan.',
+              refleksi: 'Menyebutkan satu aturan yang paling mudah dan yang paling menantang untuk dilakukan.'
+            }
+          }
+        ],
+        B: [
+          {
+            judul: 'Jejak Pahlawan Daerah & Nasional',
+            tujuan: 'Peserta didik mampu menjelaskan perjuangan dan sifat teladan minimal 1 pahlawan Indonesia, bekerja sama membuat poster biografi mini bergambar, serta menceritakan kembali keteladanannya di depan kelas.',
+            dimensi: [
+              { nama: 'Beriman, bertakwa kepada Tuhan YME, dan berakhlak mulia', elemen: 'Meneladani sifat berani, jujur, dan rela berkorban pahlawan.' },
+              { nama: 'Berkebinekaan global', elemen: 'Menghargai jasa pahlawan dari berbagai daerah Nusantara.' }
+            ],
+            alur: {
+              pengenalan: 'Menyimak kisah singkat pahlawan nasional dan daerah melalui cerita bergambar atau video edukasi.',
+              kontekstualisasi: 'Mencatat nama pahlawan, asal daerah, jasa utama, dan sikap baik yang bisa ditiru siswa SD.',
+              aksi: 'Membuat poster atau kartu biografi pahlawan dengan hiasan simbol perjuangan.',
+              refleksi: 'Menuliskan satu sikap pahlawan yang ingin diterapkan dalam kegiatan belajar sehari-hari.'
+            }
+          },
+          {
+            judul: 'Bangga Menggunakan Produk Indonesia',
+            tujuan: 'Peserta didik mampu menjelaskan contoh produk asli buatan Indonesia di sekitar mereka, membuat kolase atau poster kampanye "Cinta Produk Lokal", serta menceritakan alasan pentingnya mendukung karya bangsa sendiri.',
+            dimensi: [
+              { nama: 'Berkebinekaan global', elemen: 'Menumbuhkan rasa cinta dan bangga terhadap karya anak bangsa.' },
+              { nama: 'Kreatif', elemen: 'Menyajikan pesan ajakan cinta produk lokal secara menarik.' }
+            ],
+            alur: {
+              pengenalan: 'Mengamati benda-benda buatan Indonesia (batik, kerajinan bambu, makanan khas, buku lokal).',
+              kontekstualisasi: 'Diskusi kelompok mengenai manfaat membeli produk dalam negeri bagi masyarakat sekitar.',
+              aksi: 'Membuat poster mini bertema "Bangga Buatan Indonesia" dari guntingan gambar atau lukisan tangan.',
+              refleksi: 'Menceritakan satu produk lokal yang paling sering digunakan di rumah.'
+            }
+          }
+        ],
+        C: [
+          {
+            judul: 'Duta Disiplin & Bela Negara Pelajar',
+            tujuan: 'Peserta didik mampu menganalisis peran pelajar dalam menjaga persatuan dan ketertiban sekolah, merancang kode etik kelas/sekolah berbasis nilai Pancasila, serta mengevaluasi penerapannya selama satu bulan.',
+            dimensi: [
+              { nama: 'Beriman, bertakwa kepada Tuhan YME, dan berakhlak mulia', elemen: 'Akhlak bernegara: Melaksanakan hak dan kewajiban warga sekolah secara seimbang.' },
+              { nama: 'Bernalar kritis', elemen: 'Menganalisis pentingnya tata tertib demi kenyamanan bersama.' }
+            ],
+            alur: {
+              pengenalan: 'Diskusi mengenai makna bela negara sederhana bagi siswa SD (belajar tekun, disiplin, rukun, cinta lingkungan).',
+              kontekstualisasi: 'Mengidentifikasi perilaku yang sudah baik dan perlu ditingkatkan dalam upacara serta tata tertib sekolah.',
+              aksi: 'Menyusun piagam komitmen "Pelajar Cinta Tanah Air" dan bertugas membantu kelancaran upacara/baris-berbaris.',
+              refleksi: 'Mengevaluasi perkembangan kedisiplinan kelas dan mempresentasikan laporan singkat kepada wali kelas.'
+            }
+          },
+          {
+            judul: 'Museum Mini Sejarah Kemerdekaan',
+            tujuan: 'Peserta didik mampu menganalisis peristiwa penting sekitar proklamasi kemerdekaan Indonesia, merancang linimasa (timeline) visual atau miniatur sejarah, serta mempresentasikannya seperti pemandu museum kepada adik kelas.',
+            dimensi: [
+              { nama: 'Berkebinekaan global', elemen: 'Memahami sejarah perjuangan bangsa sebagai pemersatu.' },
+              { nama: 'Bergotong royong', elemen: 'Kolaborasi: Bekerja sama menyusun pameran sejarah kelas.' }
+            ],
+            alur: {
+              pengenalan: 'Membaca sumber sejarah singkat mengenai perjuangan menuju kemerdekaan RI.',
+              kontekstualisasi: 'Memilih 3–5 peristiwa penting untuk disusun secara kronologis dalam bentuk linimasa.',
+              aksi: 'Membuat pameran "Museum Mini Kemerdekaan" berisi linimasa bergambar, naskah proklamasi hias, dan trivia.',
+              refleksi: 'Mengevaluasi pengalaman menjadi pemandu pameran dan menuliskan makna kemerdekaan bagi pelajar masa kini.'
+            }
+          }
+        ]
+      },
+
+      'Keamanan, Keselamatan & Tanggap Bencana': {
+        A: [
+          {
+            judul: 'Aku Tahu Cara Aman di Jalan & Sekolah',
+            tujuan: 'Peserta didik mampu mengenal rambu keselamatan dasar (zebra cross, lampu lalu lintas), memilih tempat bermain yang aman di sekolah, serta mempraktikkan cara menyeberang jalan yang benar secara simulasi.',
+            dimensi: [
+              { nama: 'Mandiri', elemen: 'Kesadaran diri menjaga keselamatan fisik di lingkungan sekitar.' },
+              { nama: 'Bernalar kritis', elemen: 'Membedakan area aman dan berbahaya saat bermain.' }
+            ],
+            alur: {
+              pengenalan: 'Menyimak gambar lampu merah, kuning, hijau dan menyanyikan lagu aturan lalu lintas.',
+              kontekstualisasi: 'Mengamati lingkungan sekolah untuk mengenali sudut aman bermain dan area yang perlu diwaspadai.',
+              aksi: 'Praktik simulasi menyeberang jalan di garis zebra cross buatan menggunakan karton/lakban kelas.',
+              refleksi: 'Menyebutkan 3 langkah sebelum menyeberang (tengok kanan, kiri, kanan lagi).'
+            }
+          },
+          {
+            judul: 'Siaga Gempa Cilik: Lindungi Kepala!',
+            tujuan: 'Peserta didik mampu mengenal tanda bahaya gempa sederhana, menyebutkan 3 gerakan penyelamatan diri dasar, serta mempraktikkan simulasi berlindung di bawah meja dan berjalan tertib ke titik kumpul.',
+            dimensi: [
+              { nama: 'Mandiri', elemen: 'Tetap tenang mengikuti instruksi guru dalam situasi simulasi.' },
+              { nama: 'Bergotong royong', elemen: 'Saling menjaga dan tidak saling dorong saat evakuasi.' }
+            ],
+            alur: {
+              pengenalan: 'Mendengarkan cerita bergambar tentang gerakan bumi (gempa) tanpa menimbulkan rasa takut.',
+              kontekstualisasi: 'Mengenali posisi aman di kelas: merunduk, berlindung di bawah meja, berpegangan, lindungi kepala.',
+              aksi: 'Melakukan simulasi evakuasi gempa bersama guru menuju lapangan/titik kumpul secara tertib.',
+              refleksi: 'Menjawab pertanyaan sederhana tentang hal pertama yang harus dilakukan saat merasakan getaran.'
+            }
+          }
+        ],
+        B: [
+          {
+            judul: 'Peta Jalur Evakuasi Kelasku',
+            tujuan: 'Peserta didik mampu menjelaskan pentingnya jalur evakuasi di sekolah, bekerja sama menggambar denah jalur evakuasi sederhana dari kelas menuju titik kumpul, serta menceritakan tanda keselamatan yang ditemui.',
+            dimensi: [
+              { nama: 'Bernalar kritis', elemen: 'Memetakan rute tercepat dan teraman saat keadaan darurat.' },
+              { nama: 'Bergotong royong', elemen: 'Kolaborasi: Bekerja sama menyusun denah kelas yang akurat.' }
+            ],
+            alur: {
+              pengenalan: 'Mengamati rambu keselamatan dan pintu keluar di gedung sekolah bersama guru.',
+              kontekstualisasi: 'Berjalan menyusuri koridor dari kelas menuju lapangan sambil mencatat belokan dan hambatan.',
+              aksi: 'Menggambar poster "Peta Jalur Evakuasi Kelas" lengkap dengan panah hijau dan simbol titik kumpul.',
+              refleksi: 'Mempresentasikan rute teraman dan menjelaskan mengapa koridor tidak boleh terhalang barang.'
+            }
+          },
+          {
+            judul: 'Kotak P3K Mini & Pertolongan Pertama Dasar',
+            tujuan: 'Peserta didik mampu menjelaskan fungsi isi dasar kotak P3K (plester, kasa, antiseptik), membuat daftar panduan pertolongan luka gores kecil, serta mempraktikkan cara membersihkan dan menutup luka secara simulasi.',
+            dimensi: [
+              { nama: 'Mandiri', elemen: 'Mampu menjaga kebersihan dan keselamatan diri saat terjadi luka kecil.' },
+              { nama: 'Beriman, bertakwa kepada Tuhan YME, dan berakhlak mulia', elemen: 'Kepedulian: Membantu teman yang membutuhkan pertolongan pertama.' }
+            ],
+            alur: {
+              pengenalan: 'Mengenal benda-benda di dalam kotak P3K sekolah dan kegunaannya masing-masing.',
+              kontekstualisasi: 'Diskusi langkah tepat ketika teman terjatuh atau tergores (tenangkan, cuci air bersih, lapor guru/UKS).',
+              aksi: 'Membuat poster panduan mini P3K dan praktik simulasi memasang plester/perban bersih.',
+              refleksi: 'Menceritakan kembali nomor kontak darurat penting atau lokasi ruang UKS sekolah.'
+            }
+          }
+        ],
+        C: [
+          {
+            judul: 'Tim Siaga Bencana Sekolah (TSBS)',
+            tujuan: 'Peserta didik mampu menganalisis potensi risiko bencana di lingkungan sekolah (banjir/gempa/kebakaran), merancang buku saku atau poster kesiapsiagaan bencana, serta mengevaluasi kesiapan simulasi evakuasi sekolah.',
+            dimensi: [
+              { nama: 'Bernalar kritis', elemen: 'Mengidentifikasi titik rawan dan merumuskan langkah mitigasi logis.' },
+              { nama: 'Bergotong royong', elemen: 'Koordinasi sosial: Bekerja sebagai tim pemandu keselamatan bagi adik kelas.' }
+            ],
+            alur: {
+              pengenalan: 'Observasi lapangan untuk memetakan potensi bahaya di sekitar sekolah (saluran air, kabel, pohon tua).',
+              kontekstualisasi: 'Menyusun daftar isi "Tas Siaga Bencana" dan prosedur penyelamatan untuk setiap jenis ancaman.',
+              aksi: 'Merancang poster infografis mitigasi bencana dan membantu memandu simulasi evakuasi ringan di sekolah.',
+              refleksi: 'Mengevaluasi waktu tempuh evakuasi dan menyusun saran perbaikan keamanan sekolah.'
+            }
+          },
+          {
+            judul: 'Kampanye Keselamatan Jalan & Anti-Bahaya Listrik',
+            tujuan: 'Peserta didik mampu menganalisis penyebab umum kecelakaan anak di jalan raya dan akibat kelalaian listrik di rumah, merancang kampanye edukasi kreatif, serta mempresentasikan tips pencegahannya kepada siswa lain.',
+            dimensi: [
+              { nama: 'Bernalar kritis', elemen: 'Mengevaluasi perilaku berisiko dan menyusun solusi pencegahan.' },
+              { nama: 'Kreatif', elemen: 'Membuat media kampanye keselamatan yang mudah dipahami.' }
+            ],
+            alur: {
+              pengenalan: 'Diskusi studi kasus bahaya bermain dekat jalan raya, colokan listrik basah, atau benda tajam.',
+              kontekstualisasi: 'Mengelompokkan tips keselamatan menjadi 5 aturan emas yang mudah diingat pelajar SD.',
+              aksi: 'Membuat komik pendek atau mading kampanye keselamatan untuk dipasang di area strategis sekolah.',
+              refleksi: 'Menyampaikan refleksi mengenai kebiasaan aman baru yang mulai diterapkan di rumah dan sekolah.'
+            }
+          }
+        ]
+      },
+
+      'Warga Digital Cerdas & Aman': {
+        A: [
+          {
+            judul: 'Aturan Sehat Bermain Gawai di Rumah',
+            tujuan: 'Peserta didik mampu mengenal waktu yang baik dan kurang baik saat menggunakan HP/TV, memilih aktivitas pengganti yang menyehatkan mata, serta mempraktikkan aturan jarak pandang aman saat menonton layar.',
+            dimensi: [
+              { nama: 'Mandiri', elemen: 'Regulasi diri: Belajar berhenti bermain gawai tepat waktu.' },
+              { nama: 'Beriman, bertakwa kepada Tuhan YME, dan berakhlak mulia', elemen: 'Akhlak pribadi: Menjaga kesehatan mata dan tubuh.' }
+            ],
+            alur: {
+              pengenalan: 'Menyimak cerita tentang anak yang terlalu lama menatap layar hingga matanya lelah.',
+              kontekstualisasi: 'Memilih kartu gambar kegiatan seru tanpa layar (membaca buku, bersepeda, menggambar, bermain bersama).',
+              aksi: 'Membuat jadwal harian "Waktuku Tanpa Layar" sederhana dengan stiker warna.',
+              refleksi: 'Menyebutkan satu permainan seru bersama keluarga yang tidak memakai HP.'
+            }
+          },
+          {
+            judul: 'Kata-Kata Baik di Dunia Maya & Nyata',
+            tujuan: 'Peserta didik mampu mengenal contoh ucapan sopan dan tidak sopan saat berbicara atau mengirim pesan, memilih kata yang ramah, serta membuat poster stiker "Anak Ramah & Sopan".',
+            dimensi: [
+              { nama: 'Beriman, bertakwa kepada Tuhan YME, dan berakhlak mulia', elemen: 'Akhlak kepada manusia: Menjaga lisan dan perasaan teman.' },
+              { nama: 'Berkebinekaan global', elemen: 'Berkomunikasi sopan kepada siapa saja.' }
+            ],
+            alur: {
+              pengenalan: 'Menyimak simulasi dua cara berbicara: ramah vs kasar, lalu menebak mana yang membuat teman senang.',
+              kontekstualisasi: 'Belajar bahwa pesan teks di HP juga harus ditulis dengan sopan seperti saat berbicara langsung.',
+              aksi: 'Menggambar dan mewarnai kartu "Pesan Baikku" berisi kata semangat atau terima kasih untuk teman.',
+              refleksi: 'Menceritakan bagaimana rasanya saat menerima kata-kata yang baik.'
+            }
+          }
+        ],
+        B: [
+          {
+            judul: 'Jaga Rahasia Pribadiku di Internet',
+            tujuan: 'Peserta didik mampu menjelaskan perbedaan informasi publik dan data pribadi (alamat rumah, nomor telepon, kata sandi), membuat poster "Tameng Data Pribadi", serta menceritakan kembali kepada siapa harus melapor jika ragu.',
+            dimensi: [
+              { nama: 'Bernalar kritis', elemen: 'Memilah informasi mana yang aman dan tidak aman untuk dibagikan.' },
+              { nama: 'Mandiri', elemen: 'Menerapkan kebiasaan melindungi privasi diri.' }
+            ],
+            alur: {
+              pengenalan: 'Permainan tebak kartu: "Boleh Dibagikan vs Harus Dirahasiakan" (nama panggilan vs alamat/password).',
+              kontekstualisasi: 'Memahami aturan dasar selalu meminta izin orang tua sebelum mengunduh aplikasi atau mengisi data.',
+              aksi: 'Membuat poster berbentuk perisai/tameng berisi 4 aturan melindungi data pribadi anak.',
+              refleksi: 'Menuliskan nama orang dewasa terpercaya tempat bertanya saat menemukan hal aneh di internet.'
+            }
+          },
+          {
+            judul: 'Bijak Memilih Tontonan & Gim Edukatif',
+            tujuan: 'Peserta didik mampu menjelaskan ciri-ciri tontonan atau permainan digital yang bermanfaat bagi anak, menyusun daftar rekomendasi konten edukatif kelompok, serta menceritakan manfaatnya bagi belajar.',
+            dimensi: [
+              { nama: 'Bernalar kritis', elemen: 'Mengevaluasi kesesuaian konten digital untuk usia SD.' },
+              { nama: 'Kreatif', elemen: 'Memanfaatkan teknologi untuk belajar dan berkarya positif.' }
+            ],
+            alur: {
+              pengenalan: 'Diskusi santai tentang video/gim yang paling sering ditonton dan apa hal baik yang dipelajari.',
+              kontekstualisasi: 'Mengenal tanda batas usia tontonan dan pentingnya memilih konten yang sopan serta menambah wawasan.',
+              aksi: 'Menyusun kartu "Rekomendasi Tontonan/Belajar Seru" untuk ditempel di papan kelas.',
+              refleksi: 'Menyampaikan satu keterampilan baru yang pernah dipelajari melalui video edukasi.'
+            }
+          }
+        ],
+        C: [
+          {
+            judul: 'Saring Sebelum Sharing: Lawan Hoaks & Perundungan Siber',
+            tujuan: 'Peserta didik mampu menganalisis ciri berita palsu (hoaks) serta dampak perundungan siber (cyberbullying), merancang panduan etika digital/infografis cek fakta, serta mempresentasikan kampanye warga digital cerdas.',
+            dimensi: [
+              { nama: 'Bernalar kritis', elemen: 'Memverifikasi kebenaran sumber informasi sebelum menyebarkannya.' },
+              { nama: 'Beriman, bertakwa kepada Tuhan YME, dan berakhlak mulia', elemen: 'Menjaga etika, empati, dan tanggung jawab di ruang digital.' }
+            ],
+            alur: {
+              pengenalan: 'Menganalisis contoh judul berita yang menipu (clickbait) dan komentar tidak sopan di media sosial.',
+              kontekstualisasi: 'Mempelajari rumus 3 langkah cek fakta: cek sumber resmi, baca utuh, dan konfirmasi ke guru/orang tua.',
+              aksi: 'Merancang poster infografis atau komik edukasi bertema "Warga Digital Cerdas & Anti-Cyberbullying".',
+              refleksi: 'Mengevaluasi jejak digital yang baik dan berkomitmen menjaga kesopanan di grup pesan kelas.'
+            }
+          },
+          {
+            judul: 'Kreator Konten Positif Sekolahku',
+            tujuan: 'Peserta didik mampu menganalisis kebutuhan informasi positif bagi siswa sekolah, merancang naskah dan desain konten edukatif (poster digital/storyboard video pendek), serta mempresentasikan karyanya secara etis.',
+            dimensi: [
+              { nama: 'Kreatif', elemen: 'Menghasilkan gagasan konten digital yang mendidik dan orisinal.' },
+              { nama: 'Mandiri', elemen: 'Mengelola proses produksi karya dengan memperhatikan hak cipta sederhana.' }
+            ],
+            alur: {
+              pengenalan: 'Mengamati contoh konten edukasi anak yang baik dan mendiskusikan pentingnya mencantumkan sumber gambar.',
+              kontekstualisasi: 'Memilih satu topik positif (kebersihan, literasi, atau budi pekerti) dan menyusun naskah singkat.',
+              aksi: 'Membuat storyboard/poster kampanye digital kreatif yang siap dipajang di mading atau layar sekolah.',
+              refleksi: 'Menerima masukan dari guru dan teman serta merefleksikan manfaat berkarya positif di era digital.'
+            }
+          }
+        ]
+      },
+
+      'Ekologi & Ketahanan Pangan / Kebun Sekolah': {
+        A: [
+          {
+            judul: 'Kebun Mini Kelasku: Tanam Kacang & Sayur',
+            tujuan: 'Peserta didik mampu mengenal biji-bijian atau bibit sayur sederhana, memilih media tanam yang tepat (kapas/tanah), serta mempraktikkan cara menanam dan menyiram bibit setiap pagi dengan gembira.',
+            dimensi: [
+              { nama: 'Beriman, bertakwa kepada Tuhan YME, dan berakhlak mulia', elemen: 'Akhlak kepada alam: Mensyukuri tumbuhan sebagai sumber makanan.' },
+              { nama: 'Mandiri', elemen: 'Melakukan tugas menyiram tanaman sesuai jadwal.' }
+            ],
+            alur: {
+              pengenalan: 'Mengamati langsung biji kacang hijau, kangkung, atau sawi dan menebak makanan apa yang berasal dari tanaman.',
+              kontekstualisasi: 'Menyimak cara menanam benih dengan urutan mudah (masukkan media, taruh benih, siram secukupnya).',
+              aksi: 'Setiap siswa menanam bibit dalam gelas bekas berlabel nama dan meletakkannya di tempat cukup cahaya.',
+              refleksi: 'Menggambar tunas tanaman yang mulai tumbuh dan menceritakan perasaannya saat merawat kebun mini.'
+            }
+          },
+          {
+            judul: 'Dari Kebun ke Piringku',
+            tujuan: 'Peserta didik mampu mengenal minimal 4 jenis sayur dan buah yang bermanfaat bagi tubuh, menyebutkan bagian tanaman yang dimakan (daun/buah/akar), serta membuat kolase piring sayur berwarna.',
+            dimensi: [
+              { nama: 'Mandiri', elemen: 'Menumbuhkan kesadaran mau makan sayur dan buah.' },
+              { nama: 'Kreatif', elemen: 'Menghias karya kolase makanan sehat dari alam.' }
+            ],
+            alur: {
+              pengenalan: 'Tebak nama dan warna aneka sayur/buah segar yang dibawa guru ke kelas.',
+              kontekstualisasi: 'Mengelompokkan sayur berdasarkan bagiannya (daun: bayam, buah: tomat, akar: wortel).',
+              aksi: 'Membuat kolase gambar "Sayur Kesukaanku" menggunakan kertas warna atau cap pelepah pisang.',
+              refleksi: 'Menyebutkan satu sayur atau buah yang akan dimakan bersama keluarga di rumah.'
+            }
+          }
+        ],
+        B: [
+          {
+            judul: 'Apotek Hidup & Tanaman Obat Sekolah',
+            tujuan: 'Peserta didik mampu menjelaskan manfaat minimal 3 tanaman obat keluarga/TOGA (jahe, kunyit, lidah buaya, serai), bekerja sama menanam dan memberi label papan nama tanaman, serta menceritakan khasiat dasarnya.',
+            dimensi: [
+              { nama: 'Beriman, bertakwa kepada Tuhan YME, dan berakhlak mulia', elemen: 'Akhlak kepada alam: Melestarikan tanaman bermanfaat bagi kesehatan.' },
+              { nama: 'Bergotong royong', elemen: 'Kolaborasi: Bekerja sama menyiapkan pot dan merawat kebun TOGA.' }
+            ],
+            alur: {
+              pengenalan: 'Mencium aroma dan mengamati bentuk jahe, kunyit, serai, serta lidah buaya secara langsung.',
+              kontekstualisasi: 'Mencari tahu kegunaan dasar masing-masing tanaman obat bagi kesehatan sehari-hari.',
+              aksi: 'Menanam bibit TOGA dalam pot/polibag di sudut taman sekolah dan memasang papan nama kayu/karton.',
+              refleksi: 'Menceritakan di depan kelas manfaat salah satu tanaman TOGA yang ditanam kelompoknya.'
+            }
+          },
+          {
+            judul: 'Jurnal Pertumbuhan Sayur Sehatku',
+            tujuan: 'Peserta didik mampu menjelaskan pengaruh air, cahaya, dan tanah subur terhadap tanaman, memelihara tanaman sayur dalam polibag/botol gantung, serta menceritakan hasil pengamatan mingguan dengan tabel sederhana.',
+            dimensi: [
+              { nama: 'Bernalar kritis', elemen: 'Mengamati dan mencatat perubahan tinggi/jumlah daun tanaman secara berkala.' },
+              { nama: 'Mandiri', elemen: 'Bertanggung jawab atas perawatan tanaman kelompok.' }
+            ],
+            alur: {
+              pengenalan: 'Diskusi kebutuhan hidup tanaman agar tumbuh subur dan bebas hama secara alami.',
+              kontekstualisasi: 'Menyiapkan media tanam campuran tanah serta kompos dan menanam bibit sayur cepat panen.',
+              aksi: 'Merawat kebun vertikal/polibag selama beberapa minggu sambil mengisi jurnal tinggi tanaman.',
+              refleksi: 'Membandingkan pertumbuhan tanaman kelompok dan mempresentasikan kesimpulan sederhananya.'
+            }
+          }
+        ],
+        C: [
+          {
+            judul: 'Hidroponik Sederhana dari Botol Bekas',
+            tujuan: 'Peserta didik mampu menganalisis cara bertanam hemat lahan dan air (hidroponik sistem sumbu), merancang instalasi hidroponik mini dari botol bekas, memantau nutrisinya, serta mengevaluasi hasil panen kelompok.',
+            dimensi: [
+              { nama: 'Bernalar kritis', elemen: 'Menganalisis solusi ketahanan pangan di lahan sekolah yang terbatas.' },
+              { nama: 'Kreatif', elemen: 'Merakit sistem tanam hidroponik kreatif dari bahan daur ulang.' }
+            ],
+            alur: {
+              pengenalan: 'Mengenal konsep pertanian perkotaan (urban farming) dan prinsip kerja hidroponik sistem sumbu (wick system).',
+              kontekstualisasi: 'Merancang sketsa pemotongan botol bekas, sumbu kain flanel, media tanam, dan air nutrisi.',
+              aksi: 'Merakit kebun hidroponik mini secara berkelompok, menyemai benih sayur, dan memantau volume air rutin.',
+              refleksi: 'Mengevaluasi keberhasilan tumbuh tanaman serta menyusun panduan ringkas hidroponik untuk kelas lain.'
+            }
+          },
+          {
+            judul: 'Ekosistem Kebun Sekolah & Pangan Mandiri',
+            tujuan: 'Peserta didik mampu menganalisis rantai makanan serta peran serangga baik/kompos di kebun sekolah, merancang jadwal perawatan dan pestisida alami sederhana, serta mempresentasikan laporan panen atau pemanfaatannya.',
+            dimensi: [
+              { nama: 'Bergotong royong', elemen: 'Kolaborasi: Mengelola kebun sekolah bersama dengan pembagian peran jelas.' },
+              { nama: 'Bernalar kritis', elemen: 'Mengevaluasi kesehatan tanah, hama, dan produktivitas tanaman.' }
+            ],
+            alur: {
+              pengenalan: 'Observasi keanekaragaman hayati di kebun sekolah (tanaman, semut, cacing tanah, kupu-kupu).',
+              kontekstualisasi: 'Merencanakan perawatan alami menggunakan pupuk kompos dan semprotan air bawang/daun alami.',
+              aksi: 'Melaksanakan kerja bakti kebun sekolah, merapikan bedengan/pot, dan memanen hasil tanaman bersama.',
+              refleksi: 'Menghitung hasil panen sederhana dan mengevaluasi peran kebun dalam mendukung ketahanan pangan sekolah.'
+            }
+          }
+        ]
+      },
+
+      'Seni, Budaya & Ekspresi Kreatif': {
+        A: [
+          {
+            judul: 'Lukisan Jari & Kolase Alam Sekitarku',
+            tujuan: 'Peserta didik mampu mengenal bahan seni alami di sekitar sekolah (daun kering, ranting, kelopak jatuh), memilih kombinasi warna yang indah, serta mempraktikkan pembuatan kolase/lukisan kreatif sederhana.',
+            dimensi: [
+              { nama: 'Kreatif', elemen: 'Mengekspresikan imajinasi melalui bentuk dan warna alam.' },
+              { nama: 'Mandiri', elemen: 'Menyelesaikan karya seni dengan rapi dan percaya diri.' }
+            ],
+            alur: {
+              pengenalan: 'Mengamati warna-warni daun dan bunga yang gugur di halaman sekolah.',
+              kontekstualisasi: 'Mengumpulkan daun kering/ranting kecil yang bersih lalu menyusunnya menjadi bentuk hewan atau rumah.',
+              aksi: 'Menempelkan bahan alam menjadi kolase indah di kertas gambar dan memberi bingkai warna.',
+              refleksi: 'Menceritakan dalam 1–2 kalimat gambar apa yang berhasil dibuat hari ini.'
+            }
+          },
+          {
+            judul: 'Gerak & Lagu Ceria Nusantara',
+            tujuan: 'Peserta didik mampu mengenal irama dan lirik sederhana lagu anak/daerah, memilih gerakan tangan yang selaras dengan ketukan, serta mempraktikkan bernyanyi dan menari gembira bersama teman.',
+            dimensi: [
+              { nama: 'Berkebinekaan global', elemen: 'Menikmati keindahan lagu dan irama budaya Indonesia.' },
+              { nama: 'Bergotong royong', elemen: 'Kolaborasi: Kompak mengikuti tempo lagu bersama kelas.' }
+            ],
+            alur: {
+              pengenalan: 'Mendengarkan satu lagu daerah ceria yang mudah diikuti anak SD dan bertepuk tangan sesuai irama.',
+              kontekstualisasi: 'Mengenal gerakan sederhana (melambai, berputar pelan, melangkah) mengikuti bait lagu.',
+              aksi: 'Berlatih dan menampilkan gerak serta lagu bersama di depan kelas dengan penuh senyum.',
+              refleksi: 'Mengungkapkan bagian gerakan atau lirik yang paling menyenangkan.'
+            }
+          }
+        ],
+        B: [
+          {
+            judul: 'Panggung Dongeng & Boneka Tangan',
+            tujuan: 'Peserta didik mampu menjelaskan tokoh dan pesan baik dari dongeng pilihan, bekerja sama membuat boneka tangan dari kaus kaki/kertas bekas, serta mementaskan cerita singkat di hadapan kelas.',
+            dimensi: [
+              { nama: 'Kreatif', elemen: 'Menciptakan karakter boneka tangan dan ekspresi suara tokoh.' },
+              { nama: 'Bergotong royong', elemen: 'Kolaborasi: Berbagi peran dalam pementasan cerita kelompok.' }
+            ],
+            alur: {
+              pengenalan: 'Menyimak dongeng singkat penuh pesan moral dan mengamati contoh boneka tangan sederhana.',
+              kontekstualisasi: 'Menentukan tokoh, alur singkat, dan pesan moral yang akan dibawakan kelompok.',
+              aksi: 'Membuat boneka tangan dari bahan bekas/kertas dan mementaskan cerita mini berdurasi 3–5 menit.',
+              refleksi: 'Saling memberikan tepuk tangan apresiasi dan menceritakan pelajaran baik dari pentas teman.'
+            }
+          },
+          {
+            judul: 'Alat Musik Ritmis dari Barang Bekas',
+            tujuan: 'Peserta didik mampu menjelaskan cara benda menghasilkan bunyi, membuat satu alat musik ritmis sederhana (marakas botol/drum kaleng bekas), serta memainkannya bersama mengikuti irama lagu.',
+            dimensi: [
+              { nama: 'Kreatif', elemen: 'Mengolah barang bekas menjadi alat seni musik fungsional.' },
+              { nama: 'Bernalar kritis', elemen: 'Menguji perbedaan suara dari isian biji/kerikil/kertas yang berbeda.' }
+            ],
+            alur: {
+              pengenalan: 'Mendengarkan perbedaan bunyi tinggi, rendah, keras, dan pelan dari berbagai benda di kelas.',
+              kontekstualisasi: 'Mencoba memasukkan beras, kerikil kecil, atau kancing ke dalam botol tertutup untuk membandingkan suara.',
+              aksi: 'Merakit dan menghias alat musik ritmis lalu tampil mengiringi satu lagu daerah bersama-sama.',
+              refleksi: 'Menceritakan bagaimana cara kerja alat musik buatannya dan perasaan saat bermain musik bersama.'
+            }
+          }
+        ],
+        C: [
+          {
+            judul: 'Galeri Pameran Seni Rupa Kelas',
+            tujuan: 'Peserta didik mampu menganalisis tema pesan sosial/lingkungan yang ingin disampaikan lewat seni, merancang karya seni rupa (lukisan/patung mini/ecoprint) lengkap dengan keterangan karya, serta menyelenggarakan pameran mini sekolah.',
+            dimensi: [
+              { nama: 'Kreatif', elemen: 'Menciptakan karya seni orisinal yang sarat makna dan estetika.' },
+              { nama: 'Bergotong royong', elemen: 'Koordinasi sosial: Mengatur tata ruang galeri dan jadwal penjaga pameran.' }
+            ],
+            alur: {
+              pengenalan: 'Mengamati karya seni rupa bertema lingkungan atau budaya dan mendiskusikan pesan di baliknya.',
+              kontekstualisasi: 'Memilih tema pesan pribadi, membuat sketsa karya, dan menyiapkan alat/bahan secara mandiri.',
+              aksi: 'Mengerjakan karya seni rupa, menulis label judul serta filosofi singkat, dan menggelar "Galeri Mini Kelas".',
+              refleksi: 'Mengevaluasi apresiasi pengunjung serta merefleksikan perkembangan kepercayaan diri dalam berkarya.'
+            }
+          },
+          {
+            judul: 'Teater Mini & Musikalisasi Puisi',
+            tujuan: 'Peserta didik mampu menganalisis makna mendalam dari sebuah puisi bertema persahabatan/alam/budaya, merancang pementasan musikalisasi puisi atau teater mini, serta mengevaluasi kekompakan penampilan tim.',
+            dimensi: [
+              { nama: 'Kreatif', elemen: 'Memadukan sastra, intonasi suara, gerak tubuh, dan iringan musik.' },
+              { nama: 'Berkebinekaan global', elemen: 'Menghargai ragam ekspresi seni dan bahasa sebagai bagian budaya.' }
+            ],
+            alur: {
+              pengenalan: 'Membaca beberapa puisi inspiratif dan mendiskusikan emosi serta suasana yang ingin dibangun.',
+              kontekstualisasi: 'Membagi peran pembaca, pengiring musik sederhana, pengatur properti, dan sutradara kelompok.',
+              aksi: 'Berlatih rutin dengan memperhatikan artikulasi, ekspresi, dan tempo, lalu tampil pada panggung seni sekolah.',
+              refleksi: 'Mengevaluasi kerja sama tim dan menuliskan pengalaman paling berkesan selama proses latihan.'
             }
           }
         ]
